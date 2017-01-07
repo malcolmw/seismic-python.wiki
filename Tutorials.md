@@ -1,1 +1,1 @@
-* fetch_data
+[fetch_data](https://github.com/malcolmw/SeismicPython/wiki/fetch_data-Tutorial)
